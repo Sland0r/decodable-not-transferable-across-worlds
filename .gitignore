@@ -1,0 +1,28 @@
+# Machine-specific path overrides (copy configs/paths.example.yaml)
+configs/paths.yaml
+
+# Fetched upstream code and weights
+third_party/
+checkpoints/
+
+# Data and outputs. Anchored to the repo root: an unanchored `data/` would also
+# match the atomic_action/data/ package.
+/data/
+/results/
+*.ckpt
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# SLURM
+/logs/
+slurm-*.out

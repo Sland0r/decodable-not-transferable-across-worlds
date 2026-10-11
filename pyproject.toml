@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atomic-action"
+version = "1.0.0"
+description = "Code for 'Decodable, Not Transferable: Latent Actions Across Worlds' (PTA @ NeurIPS 2026)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Alessio Colombo" },
+    { name = "May Lee" },
+    { name = "Elyanne Oey" },
+    { name = "Isabelle A. Kampono" },
+    { name = "Stipe Frkovic" },
+    { name = "Dheeraj Varghese" },
+    { name = "Cees G. M. Snoek" },
+]
+
+# The analysis half of the pipeline (stages 3-4). Data collection and latent
+# extraction need the extras below.
+dependencies = [
+    "numpy>=1.23",
+    "scikit-learn>=1.2",
+    "torch>=2.0",
+    "matplotlib>=3.6",
+    "PyYAML>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Sland0r/decodable-not-transferable-across-worlds"
+
+[project.optional-dependencies]
+# Stage 1: the Retro corpus (Linux; game ROMs are not included).
+retro = ["stable-retro>=0.9.1", "gymnasium>=0.29", "opencv-python-headless>=4.7", "av>=10.0"]
+# Stage 1: the Open-P2P subset.
+fetch = ["huggingface_hub>=0.20"]
+# Stage 2: AdaWorld and Olaf-World extraction, on top of scripts/fetch_upstream.sh.
+lam = ["opencv-python-headless>=4.7", "einops>=0.6", "lightning>=2.0", "huggingface_hub>=0.20"]
+# Stage 2: VideoFlexTok extraction, on top of `pip install -e third_party/ml-videoflextok`.
+videoflextok = ["decord>=0.6", "huggingface_hub>=0.20"]
+# Visual-content targets (Table 21).
+visual = ["opencv-python-headless>=4.7"]
+# UMAP projections (Figures 3, 9, 10).
+umap = ["umap-learn>=0.5.3"]
+dev = ["pytest>=7.0", "pytest-timeout>=2.1"]
+# Everything the analysis and figure stages can use.
+all = ["atomic-action[fetch,visual,umap,dev]"]
+
+[project.scripts]
+atomic-action = "atomic_action.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["atomic_action*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --timeout=600"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::FutureWarning",
+]

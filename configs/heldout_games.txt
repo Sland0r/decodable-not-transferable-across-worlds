@@ -1,0 +1,44 @@
+# Held-out games for the group-aware probe split (--split heldout).
+# Drawn by atomic_action.analysis.splits.held_out_games:
+#   seed=42 frac=0.2 of 193 games
+# 39 games, sorted. Committed: re-running the draw is not how
+# this list is reproduced -- reading this file is.
+AdventuresOfYogiBear-Snes
+AeroTheAcroBat-Snes
+AlfredChicken-GameBoy
+Alien3-Sms
+AsterixAndTheSecretMission-Sms
+BoogermanAPickAndFlickAdventure-Snes
+ChesterCheetahTooCoolToFool-Snes
+DiggerTheLegendOfTheLostCity-Nes
+FoxsPeterPanAndThePiratesTheRevengeOfCaptainHook-Nes
+GhostsnGoblins-Nes
+GhoulSchool-Nes
+HarleysHumongousAdventure-Snes
+JackieChansActionKungFu-Nes
+JetsonsInvasionOfThePlanetPirates-Snes
+JoeAndMac-Snes
+KabukiQuantumFighter-Nes
+KaiketsuYanchaMaru2KarakuriLand-Nes
+MagicalQuestStarringMickeyMouse-Snes
+MasterOfDarkness-Sms
+MegaMan2-Nes
+NinjaCrusaders-Nes
+NinjaGaidenIIITheAncientShipOfDoom-Nes
+PanicRestaurant-Nes
+PitfallTheMayanAdventure-Snes
+PizzaPop-Nes
+PuttySquad-Snes
+RoadRunnersDeathValleyRally-Snes
+RoboCopVersusTheTerminator-Sms
+RunSaber-Snes
+SimpsonsBartVsTheWorld-Nes
+SnowBrothers-Nes
+SuperMarioBros3-Nes
+SuperStarWars-Snes
+SuperStarWarsTheEmpireStrikesBack-Snes
+SuperTurrican2-Snes
+SuperWidget-Snes
+TazMania-Sms
+Toki-Nes
+TotalRecall-Nes

@@ -1,0 +1,6 @@
+# Four games for `atomic-action reproduce --smoke`: two from train_games.txt and
+# two from heldout_games.txt, so both sides of the held-out split are non-empty.
+8Eyes-Nes
+ActionPachio-Snes
+AlfredChicken-GameBoy
+Alien3-Sms

@@ -1,0 +1,32 @@
+# Copy to configs/paths.yaml and edit. Every key is optional; anything omitted
+# falls back to a repo-relative default under ./data or ./results.
+#
+# Precedence: CLI argument > ATOMIC_ACTION_<KEY> env var > this file > default.
+# Check what resolved with:  atomic-action paths
+
+# --- stage 1: raw data ------------------------------------------------------
+retro_root: ./data/retro
+p2p_root: ./data/open-p2p-subset
+retroact_csv: ./configs/RetroAct.csv
+
+# --- upstream model code (scripts/fetch_upstream.sh) ------------------------
+third_party: ./third_party
+adaworld_root: ./third_party/AdaWorld
+olafworld_root: ./third_party/Olaf-World
+
+# --- checkpoints (scripts/fetch_checkpoints.sh) -----------------------------
+checkpoints: ./checkpoints
+
+# --- stage 2 output ---------------------------------------------------------
+latents_root: ./data/latents
+
+# --- stages 3-4 output ------------------------------------------------------
+results_root: ./results
+figures_root: ./results/figures
+tables_root: ./results/tables
+
+# Example for a cluster with a separate data filesystem:
+#   retro_root:   /data/<you>/retro
+#   p2p_root:     /data/<you>/open-p2p-subset
+#   latents_root: /data/<you>/latents
+#   checkpoints:  /data/<you>/checkpoints
