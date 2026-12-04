@@ -30,7 +30,7 @@ dependencies = [
 ]
 
 [project.urls]
-Paper = "https://openreview.net/forum?id=xm1HUPnL4w"
+Paper = "https://arxiv.org/abs/2612.06101"
 Repository = "https://github.com/Sland0r/decodable-not-transferable-across-worlds"
 
 [project.optional-dependencies]
