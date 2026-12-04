@@ -4,7 +4,7 @@ Code for the paper by Alessio Colombo, May Lee, Elyanne Oey, Isabelle A. Kampono
 Stipe Frkovic, Dheeraj Varghese and Cees G. M. Snoek (University of Amsterdam),
 NeurIPS 2026 Workshop *PTA: From Pretrained Representations to Acting Agents*.
 
-Paper: <https://openreview.net/forum?id=xm1HUPnL4w> · Project page: <https://sland0r.github.io/decodable-not-transferable/>
+Paper: [arXiv:2612.06101](https://arxiv.org/abs/2612.06101) · [OpenReview](https://openreview.net/forum?id=xm1HUPnL4w) · Project page: <https://sland0r.github.io/decodable-not-transferable/>
 
 > Latent action models aim to make unlabeled video useful for learning
 > controllable world models by inferring latent actions from visual transitions.
@@ -154,12 +154,15 @@ the places where its text and the code that produced its numbers differ.
 
 ```bibtex
 @inproceedings{colombo2026decodable,
-  title     = {Decodable, Not Transferable: Latent Actions Across Worlds},
-  author    = {Colombo, Alessio and Lee, May and Oey, Elyanne and Kampono, Isabelle A. and
-               Frkovic, Stipe and Varghese, Dheeraj and Snoek, Cees G. M.},
-  booktitle = {NeurIPS 2026 Workshop on From Pretrained Representations to Acting Agents (PTA)},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=xm1HUPnL4w}
+  title         = {Decodable, Not Transferable: Latent Actions Across Worlds},
+  author        = {Colombo, Alessio and Lee, May and Oey, Elyanne and Kampono, Isabelle A. and
+                   Frkovic, Stipe and Varghese, Dheeraj and Snoek, Cees G. M.},
+  booktitle     = {NeurIPS 2026 Workshop on From Pretrained Representations to Acting Agents (PTA)},
+  year          = {2026},
+  eprint        = {2612.06101},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.06101}
 }
 ```
 
